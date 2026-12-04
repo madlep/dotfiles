@@ -1,5 +1,11 @@
 vim.loader.enable()
 
+local _, user_local = pcall(require, "user.local")
+
+if user_local then
+    user_local.before_config()
+end
+
 require("user.options")
 
 -- migrate from packer -> vim.pack
@@ -19,3 +25,8 @@ require("user.lsp")
 require("user.keymaps")
 require("user.commands")
 require("user.preview")
+require("user.obsidian")
+
+if user_local then
+    user_local.after_config()
+end

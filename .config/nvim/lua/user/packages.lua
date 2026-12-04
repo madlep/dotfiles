@@ -195,6 +195,14 @@ local packages = {
         src = "https://github.com/onsails/lspkind.nvim",
         data = { setup = "lspkind" }
     },
+
+
+    -- notes
+    {
+        src = "https://github.com/obsidian-nvim/obsidian.nvim",
+        version = vim.version.range "*", -- use latest release, remove to use latest commit
+    },
+
 }
 
 local function package_name(spec)

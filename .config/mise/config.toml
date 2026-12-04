@@ -5,3 +5,7 @@ elixir = "1.20.5-otp-29"
 rust = '1.95.0'
 rebar = { version = "latest", asset_pattern = "rebar3" }
 jj = "latest"
+python = "3.15.0"
+uv = "latest"
+ruff = "latest"
+"pipx:basedpyright" = "latest"
