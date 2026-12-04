@@ -188,3 +188,5 @@ function tmclear {
 
 safe_source ~/.zshrc_local
 source /opt/homebrew/share/powerlevel10k/powerlevel10k.zsh-theme
+
+source <(COMPLETE=zsh jj)
