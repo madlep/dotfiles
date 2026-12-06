@@ -1,8 +1,8 @@
 vim.loader.enable()
 
-local _, user_local = pcall(require, "user.local")
+local user_local_success, user_local = pcall(require, "user.local")
 
-if user_local then
+if user_local_success then
     user_local.before_config()
 end
 
@@ -27,6 +27,6 @@ require("user.commands")
 require("user.preview")
 require("user.obsidian")
 
-if user_local then
+if user_local_success then
     user_local.after_config()
 end
