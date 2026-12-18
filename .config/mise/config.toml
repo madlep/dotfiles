@@ -1,12 +1,9 @@
 [tools]
 neovim = "latest"
-erlang  = "29.1.3"
+erlang  = "latest"
 elixir = "1.20.5-otp-29"
-rust = '1.95.0'
-rebar = { version = "latest", asset_pattern = "rebar3" }
 jj = "latest"
-python = "3.15.0"
-uv = "latest"
-ruff = "latest"
-"pipx:basedpyright" = "latest"
 "pipx:jj-stack" = "latest"
+uv = "latest"
+"github:erlang/rebar3" = "latest"
+"aqua:gleam-lang/gleam" = "latest"
